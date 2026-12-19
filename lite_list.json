@@ -2428,6 +2428,90 @@
    "size": 197,
    "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-stream.ini-01.zip",
    "gpu": "all"
+  },
+  {
+   "name": "mainv1.scm",
+   "path": "data/script/mainv1.scm",
+   "size": 3169778,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "scriptv1.img",
+   "path": "data/script/scriptv1.img",
+   "size": 561152,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "MINFO.BIN",
+   "path": "models/MINFO.BIN",
+   "size": 41100,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "timecyc.aaa",
+   "path": "data/timecyc.aaa",
+   "size": 38805,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "timecycp.dat",
+   "path": "data/timecycp.dat",
+   "size": 41058,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "shopuvs.dat",
+   "path": "data/shopuvs.dat",
+   "size": 30509,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "mobile.pvr.dat",
+   "path": "texdb/mobile/mobile.pvr.dat",
+   "size": 8712314,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "mobile.pvr.tmb",
+   "path": "texdb/mobile/mobile.pvr.tmb",
+   "size": 3940,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "mobile.pvr.toc",
+   "path": "texdb/mobile/mobile.pvr.toc",
+   "size": 792,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "mobile.dxt.dat",
+   "path": "texdb/mobile/mobile.dxt.dat",
+   "size": 7267946,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "mobile.dxt.tmb",
+   "path": "texdb/mobile/mobile.dxt.tmb",
+   "size": 3940,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "mobile.dxt.toc",
+   "path": "texdb/mobile/mobile.dxt.toc",
+   "size": 792,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "gpu": "all"
   }
  ]
 }

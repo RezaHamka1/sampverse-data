@@ -4663,6 +4663,86 @@
      "gpu": "all"
     }
    ]
+  },
+  {
+   "name": "lite-core-01.zip",
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
+   "size": 6394178,
+   "sha256": "815c7906215d9ea76edc2f6ed70ea45514d5ecdff192850d9b1cd834a5ff7f9c",
+   "files": [
+    {
+     "path": "data/script/mainv1.scm",
+     "size": 3169778,
+     "sha256": "c09e88e03e726a2f061bbbdf7a9ae8e8c3af0881092bd6be0c48054d0a93e60d",
+     "gpu": "all"
+    },
+    {
+     "path": "data/script/scriptv1.img",
+     "size": 561152,
+     "sha256": "d7d76957df37eb85b2df3aff1cf9ab9963a152b19e4a208cd5e49e72a457f525",
+     "gpu": "all"
+    },
+    {
+     "path": "models/MINFO.BIN",
+     "size": 41100,
+     "sha256": "2cae9955a49994020952db166fbc4d49415c26d36912a98288980a12ad904573",
+     "gpu": "all"
+    },
+    {
+     "path": "data/timecyc.aaa",
+     "size": 38805,
+     "sha256": "17eafacd3a6c03731511a91ea830a48c57b2a26b7d14b1b8e6c1a56f34c9b43e",
+     "gpu": "all"
+    },
+    {
+     "path": "data/timecycp.dat",
+     "size": 41058,
+     "sha256": "e5671b8d1f7d803efae7d3838bd78667591f54756dd5065196a89a2be4555fe4",
+     "gpu": "all"
+    },
+    {
+     "path": "data/shopuvs.dat",
+     "size": 30509,
+     "sha256": "4b74b27a88807e5fe2ac9ec7d21dbd1198d1f3447db2d1bc745bf7a82d487183",
+     "gpu": "all"
+    },
+    {
+     "path": "texdb/mobile/mobile.pvr.dat",
+     "size": 8712314,
+     "sha256": "e9e54b41d5e161c14939ed05fed28ea037a54ebe1a2df83b136bc632c408b793",
+     "gpu": "all"
+    },
+    {
+     "path": "texdb/mobile/mobile.pvr.tmb",
+     "size": 3940,
+     "sha256": "e01faca8b96b097667bb267df0a4727c1e8a9bb5f47a724e0d532623fd7dd57a",
+     "gpu": "all"
+    },
+    {
+     "path": "texdb/mobile/mobile.pvr.toc",
+     "size": 792,
+     "sha256": "8bbf2aa2ea703c3c286076805c36d4e8397a074be65b1a16a3928026651f4403",
+     "gpu": "all"
+    },
+    {
+     "path": "texdb/mobile/mobile.dxt.dat",
+     "size": 7267946,
+     "sha256": "4a07efb62967b47e4d120c668bdf22adc84ad8a465b2c941adad980e74568a98",
+     "gpu": "all"
+    },
+    {
+     "path": "texdb/mobile/mobile.dxt.tmb",
+     "size": 3940,
+     "sha256": "e01faca8b96b097667bb267df0a4727c1e8a9bb5f47a724e0d532623fd7dd57a",
+     "gpu": "all"
+    },
+    {
+     "path": "texdb/mobile/mobile.dxt.toc",
+     "size": 792,
+     "sha256": "47aad4ba5a98825c1976f8b40fb8581c6eceab00f9f831008239e2cd69631cad",
+     "gpu": "all"
+    }
+   ]
   }
  ],
  "common": [
