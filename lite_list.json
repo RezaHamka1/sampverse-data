@@ -2512,6 +2512,335 @@
    "size": 792,
    "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-core-01.zip",
    "gpu": "all"
+  },
+  {
+   "name": "AudioEventHistory.txt",
+   "path": "audio/CONFIG/AudioEventHistory.txt",
+   "size": 114056,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "BankLkup.dat",
+   "path": "audio/CONFIG/BankLkup.dat",
+   "size": 8520,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "BankSlot.dat",
+   "path": "audio/CONFIG/BankSlot.dat",
+   "size": 216902,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "EventVol.dat",
+   "path": "audio/CONFIG/EventVol.dat",
+   "size": 45402,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "PakFiles.dat",
+   "path": "audio/CONFIG/PakFiles.dat",
+   "size": 468,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "SOUNDINF.DAT",
+   "path": "audio/CONFIG/SOUNDINF.DAT",
+   "size": 746760,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "StrmPaks.dat",
+   "path": "audio/CONFIG/StrmPaks.dat",
+   "size": 272,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "TRKHEAD.DAT",
+   "path": "audio/CONFIG/TRKHEAD.DAT",
+   "size": 15506696,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "TrakLkup.dat",
+   "path": "audio/CONFIG/TrakLkup.dat",
+   "size": 23064,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "FEET.osw",
+   "path": "audio/SFX/FEET.osw",
+   "size": 138118,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "FEET.osw.idx",
+   "path": "audio/SFX/FEET.osw.idx",
+   "size": 1220,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "GENRL.osw",
+   "path": "audio/SFX/GENRL.osw",
+   "size": 9362373,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "GENRL.osw.idx",
+   "path": "audio/SFX/GENRL.osw.idx",
+   "size": 20868,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "PAIN_A.osw",
+   "path": "audio/SFX/PAIN_A.osw",
+   "size": 3247335,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "PAIN_A.osw.idx",
+   "path": "audio/SFX/PAIN_A.osw.idx",
+   "size": 12836,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "AA.osw",
+   "path": "audio/STREAMS/AA.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "AA.osw.idx",
+   "path": "audio/STREAMS/AA.osw.idx",
+   "size": 1522,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "ADVERTS.osw",
+   "path": "audio/STREAMS/ADVERTS.osw",
+   "size": 3516982,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "ADVERTS.osw.idx",
+   "path": "audio/STREAMS/ADVERTS.osw.idx",
+   "size": 1591,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "AMBIENCE.osw",
+   "path": "audio/STREAMS/AMBIENCE.osw",
+   "size": 22719112,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "AMBIENCE.osw.idx",
+   "path": "audio/STREAMS/AMBIENCE.osw.idx",
+   "size": 924,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "BEATS.osw",
+   "path": "audio/STREAMS/BEATS.osw",
+   "size": 9415375,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "BEATS.osw.idx",
+   "path": "audio/STREAMS/BEATS.osw.idx",
+   "size": 234,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CH.osw",
+   "path": "audio/STREAMS/CH.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CH.osw.idx",
+   "path": "audio/STREAMS/CH.osw.idx",
+   "size": 2994,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CO.osw",
+   "path": "audio/STREAMS/CO.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CO.osw.idx",
+   "path": "audio/STREAMS/CO.osw.idx",
+   "size": 3569,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CR.osw",
+   "path": "audio/STREAMS/CR.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CR.osw.idx",
+   "path": "audio/STREAMS/CR.osw.idx",
+   "size": 3592,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CUTSCENE.osw",
+   "path": "audio/STREAMS/CUTSCENE.osw",
+   "size": 301175,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "CUTSCENE.osw.idx",
+   "path": "audio/STREAMS/CUTSCENE.osw.idx",
+   "size": 3247,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "DS.osw",
+   "path": "audio/STREAMS/DS.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "DS.osw.idx",
+   "path": "audio/STREAMS/DS.osw.idx",
+   "size": 4121,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "HC.osw",
+   "path": "audio/STREAMS/HC.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "HC.osw.idx",
+   "path": "audio/STREAMS/HC.osw.idx",
+   "size": 2649,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "MH.osw",
+   "path": "audio/STREAMS/MH.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "MH.osw.idx",
+   "path": "audio/STREAMS/MH.osw.idx",
+   "size": 3500,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "MR.osw",
+   "path": "audio/STREAMS/MR.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "MR.osw.idx",
+   "path": "audio/STREAMS/MR.osw.idx",
+   "size": 3385,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "NJ.osw",
+   "path": "audio/STREAMS/NJ.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "NJ.osw.idx",
+   "path": "audio/STREAMS/NJ.osw.idx",
+   "size": 2994,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "RE.osw",
+   "path": "audio/STREAMS/RE.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "RE.osw.idx",
+   "path": "audio/STREAMS/RE.osw.idx",
+   "size": 3707,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "RG.osw",
+   "path": "audio/STREAMS/RG.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "RG.osw.idx",
+   "path": "audio/STREAMS/RG.osw.idx",
+   "size": 3914,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "TK.osw",
+   "path": "audio/STREAMS/TK.osw",
+   "size": 15462,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
+  },
+  {
+   "name": "TK.osw.idx",
+   "path": "audio/STREAMS/TK.osw.idx",
+   "size": 2327,
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "gpu": "all"
   }
  ]
 }

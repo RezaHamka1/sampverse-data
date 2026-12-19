@@ -4743,6 +4743,296 @@
      "gpu": "all"
     }
    ]
+  },
+  {
+   "name": "lite-audio-01.zip",
+   "url": "https://github.com/RezaHamka1/sampverse-data/releases/download/data-v1/lite-audio-01.zip",
+   "size": 47141272,
+   "sha256": "cd685edeb9a7f0f3ffef8230bc7c470230d07f7ce43e8bb80442d022a77d4b72",
+   "files": [
+    {
+     "path": "audio/CONFIG/AudioEventHistory.txt",
+     "size": 114056,
+     "sha256": "bdc80c1cb520ae10c7952af4d402e0a3802901eb724f44e9de6007fc8b810dc0",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/BankLkup.dat",
+     "size": 8520,
+     "sha256": "b89a66ddef4e5da74c4c13abb38a9aa7985397bee45b00e080da89f07a1eee50",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/BankSlot.dat",
+     "size": 216902,
+     "sha256": "aa7035f9c914cd3b73f9535b2794a10febeebfbcdb166d340d875093eab71e72",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/EventVol.dat",
+     "size": 45402,
+     "sha256": "ad8bab3deff68a93787566dab34b33d37876ba9e15308386e2166837024059a8",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/PakFiles.dat",
+     "size": 468,
+     "sha256": "36bc8f4814d4ef4dc3b7c43ae5c26f0de1feeda1bc15cdf2250456d2927bc57c",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/SOUNDINF.DAT",
+     "size": 746760,
+     "sha256": "639b880be8c20dd35b2a8702f2ec466946cf8ed44b8f3fd0a74fb8342af16d99",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/StrmPaks.dat",
+     "size": 272,
+     "sha256": "03e32ee0efb3505d0cea13952370d24a417799b085946087c851060d4120dea0",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/TRKHEAD.DAT",
+     "size": 15506696,
+     "sha256": "6474abc1c02ed8647caca1c107e0d067cce2715021f9420c009c0f763ad1c0e4",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/CONFIG/TrakLkup.dat",
+     "size": 23064,
+     "sha256": "adf22fcdfe798c7ad59f1b8fbf6a71574fbf06f1ca39a074ad2b3163c341c0d9",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/SFX/FEET.osw",
+     "size": 138118,
+     "sha256": "d43473f63e8379f65be9eb9f43ca3218bfd7cc1769041f0a417b25da3f332336",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/SFX/FEET.osw.idx",
+     "size": 1220,
+     "sha256": "13debe852688a01ff4e2f789f939747922e19ae59c59287b4f601095669e20d6",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/SFX/GENRL.osw",
+     "size": 9362373,
+     "sha256": "3d469654805f1c457bdcdd8025f4e8840b3d6674503be53709484d8680544328",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/SFX/GENRL.osw.idx",
+     "size": 20868,
+     "sha256": "dbdf66a159e3a4d855cbc1ca56df5e575025cb6b928ff04448c37f2f70df2c9a",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/SFX/PAIN_A.osw",
+     "size": 3247335,
+     "sha256": "b6e917e21c007e394b76b0d1f7121b5f1c6f397073de3554b8b56599104816e1",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/SFX/PAIN_A.osw.idx",
+     "size": 12836,
+     "sha256": "6f64edb08e2a7e0895a70a2467d6e848e2cffcb189adaf2d74a014189060ea43",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/AA.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/AA.osw.idx",
+     "size": 1522,
+     "sha256": "0971a591a39cc7aa2ee6071e1a87b3571e708fc0446ec083068a075c9f396466",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/ADVERTS.osw",
+     "size": 3516982,
+     "sha256": "ca963094f2b6d8600e3a7ad5c1cb82794c739615f9dfd0e1518966406a5d8aab",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/ADVERTS.osw.idx",
+     "size": 1591,
+     "sha256": "d2cdf4c804cef5f74f9548b8bb2cf5cd72a7b86665d8b2e493882e50bb3cb998",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/AMBIENCE.osw",
+     "size": 22719112,
+     "sha256": "fbe8d0c10cf5af252496e2a5729efae6e0afe37004d5905d872cf6dcc83fe272",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/AMBIENCE.osw.idx",
+     "size": 924,
+     "sha256": "d763e98e94b87349f748e02943a02eff06b8daac448b5da6f09b0f09db9c4e83",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/BEATS.osw",
+     "size": 9415375,
+     "sha256": "fcc146dddf929869ae0d40bdb21d8b5463689a6f8b9c432dd028d907c9f432b2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/BEATS.osw.idx",
+     "size": 234,
+     "sha256": "1d3e87031cbaf9c1d7be0a33265d548ec39d4a3e8840ed8c6bdeea4e3b734c09",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CH.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CH.osw.idx",
+     "size": 2994,
+     "sha256": "9dcf1445dcd6145aeab790d5eeff737b7f085dde07e42091d6bf523b197e123c",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CO.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CO.osw.idx",
+     "size": 3569,
+     "sha256": "c057f5a0eb6df6dec863e25561995cfb69afd1dfddd92c608f720254ca60a4c8",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CR.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CR.osw.idx",
+     "size": 3592,
+     "sha256": "b6a7ef38f6aee88eb60c2d0500be46f7e8cac38b72c738071404640854f98485",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CUTSCENE.osw",
+     "size": 301175,
+     "sha256": "0fcbd6cb6aea4f51eddb8b9213ccd5cc9445422d4d4eeedb9c457b2bdc1d13a1",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/CUTSCENE.osw.idx",
+     "size": 3247,
+     "sha256": "e7baeb71062f2e1c90e1f7c010d5106b616e59efb876b7524a31f6ca740b75ca",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/DS.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/DS.osw.idx",
+     "size": 4121,
+     "sha256": "abe5af8acca600fc6ec041e35ccd1a3735ddaf78906667dab39a5542d12dee41",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/HC.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/HC.osw.idx",
+     "size": 2649,
+     "sha256": "baf0fc96a4818b1499969853fb144c7a4ef2f1dfe171a7bd2559dffc2c7c15a9",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/MH.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/MH.osw.idx",
+     "size": 3500,
+     "sha256": "6796adf0a3d204e85951924ba5792297acf8f67f2ce03cb66d3303b230b0d3ad",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/MR.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/MR.osw.idx",
+     "size": 3385,
+     "sha256": "7c789c2faaf83ec6ae0fb281955926103a085cba02c349291e36d8dc1d6fe046",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/NJ.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/NJ.osw.idx",
+     "size": 2994,
+     "sha256": "980e1a5145799c5bad42635c5b934562e0acb7e1146b79071734eaed48b711f0",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/RE.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/RE.osw.idx",
+     "size": 3707,
+     "sha256": "292c0a3fb991236d2c951eb40c93136ea61641c1cab3f72a810eaf0a39cd233b",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/RG.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/RG.osw.idx",
+     "size": 3914,
+     "sha256": "9d3e8370bb96c11927ad4785af68ebbae7bbee64ef213852655a0430424c1314",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/TK.osw",
+     "size": 15462,
+     "sha256": "b9ef847a3745a45819fd5b56a72e15909e2dacadf36f40dfe1f494c6deeeb5d2",
+     "gpu": "all"
+    },
+    {
+     "path": "audio/STREAMS/TK.osw.idx",
+     "size": 2327,
+     "sha256": "db3f6081c7d8c605e34b3daa7f7033f0efb335a0fc478944a7ba1b599c545926",
+     "gpu": "all"
+    }
+   ]
   }
  ],
  "common": [
